@@ -9,7 +9,7 @@
 <br/>
 
 <!-- PLATFORM LINKS GRID -->
-<table align="center" cellspacing="12">
+<table align="center" cellspacing="12" border="2">
 <tr>
 
 <td align="center" width="190">
@@ -289,6 +289,12 @@ Server-side pagination and filtered CSV export for efficient exploration of larg
   <source media="(min-width: 700px)" srcset="images/hero-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="images/hero-m-dark.svg" />
   <img src="images/hero-m-light.svg" width="100%" alt="Tapan Vachhani: Full-Stack Web Developer | MERN Stack | UI/UX Designer | IIIT Surat Hackathon Winner" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/space-shooter-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./dist/space-shooter-light.svg">
+  <img alt="GitHub contribution heatmap" src="./dist/space-shooter-dark.svg">
 </picture>
 
 </div>

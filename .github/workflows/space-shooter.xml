@@ -1,0 +1,38 @@
+name: Generate space-shooter heatmap
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # every day at 00:00 UTC
+  workflow_dispatch: # lets you run it manually from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/space-shooter.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build SVGs
+        run: node .github/scripts/space-shooter.mjs
+        env:
+          # Optional: add a classic PAT (read:user) as secret GH_PAT to include private contributions.
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GH_USERNAME: vachhani-tapan
+          OUT_DIR: dist
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist
+          git diff --cached --quiet || (git commit -m "chore: update space-shooter heatmap" && git push)
