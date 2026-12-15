@@ -94,7 +94,7 @@ I'm a **Full-Stack Developer** who turns ideas into fast, clean and scalable web
 
 <td width="40%" align="center" valign="middle">
 
-<img src="images/coder-laptop.gif" width="420" alt="Coding animation" />
+<img src="images/coder-laptop.gif" width="380" alt="Coding animation" />
 
 </td>
 
