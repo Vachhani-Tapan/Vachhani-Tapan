@@ -8,28 +8,46 @@
 
 <br/>
 
-<div align="center">
+<!-- PLATFORM LINKS GRID -->
+<table align="center" cellspacing="12">
+<tr>
 
-<a href="https://www.tapanvachhani.me/" style="display:inline-block;">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
-
-<a href="https://drive.google.com/file/d/1CsWIDnUxHA5ujMmmrh3b8-0_KC45N6-w/view?usp=sharing" style="display:inline-block;">
-  <img src="https://img.shields.io/badge/Resume-Download-1E90FF?style=for-the-badge&logo=files&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/tapanvachhani/" style="display:inline-block; margin:4px;">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://leetcode.com/u/TapanVachhani/" style="display:inline-block;">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-F89F1B?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-</div>
-
+<td align="center" width="190">
+<a href="https://www.tapanvachhani.me/">
+<img src="https://cdn.simpleicons.org/googlechrome/FF5722" width="64" height="64" alt="Portfolio" />
 <br/><br/>
+<img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
+</td>
 
+<td align="center" width="190">
+<a href="https://drive.google.com/file/d/1CsWIDnUxHA5ujMmmrh3b8-0_KC45N6-w/view?usp=sharing">
+<img src="https://cdn.simpleicons.org/googledrive/1E90FF" width="64" height="64" alt="Resume" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Resume-Download-1E90FF?style=for-the-badge&logo=files&logoColor=white" />
+</a>
+</td>
+
+<td align="center" width="190">
+<a href="https://www.linkedin.com/in/tapanvachhani/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="64" height="64" alt="LinkedIn" />
+<br/><br/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+</td>
+
+<td align="center" width="190">
+<a href="https://leetcode.com/u/TapanVachhani/">
+<img src="https://cdn.simpleicons.org/leetcode/F89F1B" width="64" height="64" alt="LeetCode" />
+<br/><br/>
+<img src="https://img.shields.io/badge/LeetCode-Profile-F89F1B?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+</td>
+
+</tr>
+</table>
+
+<br/>
 
 </div>
 
@@ -37,44 +55,75 @@
 
 # 🧑‍💻 About Me
 
-<img align="right" src="development-01_20260502161037.gif" width="280"/>
+<table width="100%">
+<tr>
 
-- 💻 Full-Stack Developer (MERN Stack)  
-- 🧠 Learning DSA & Problem Solving  
-- 🏆 IIIT Surat Hackathon Winner  
-- 🎯 Focused on building scalable & real-world applications  
-- 📈 Consistently improving on LeetCode  
-- 🔥 Daily coding & consistency mindset  
-- 🤝 Open to collaboration on impactful projects  
-- 🎨 Passion for UI/UX design  
+<td width="60%" valign="middle">
 
-<br><br>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=A855F7&width=520&lines=Turning+ideas+into+real-world+web+apps;One+commit+at+a+time;Code+%E2%80%A2+Design+%E2%80%A2+Ship" alt="Typing intro" />
+
+### Hi, I'm **Tapan Vachhani**
+
+I'm a **Full-Stack Developer** who turns ideas into fast, clean and scalable web apps with the **MERN stack**. I design the interfaces myself in **Figma**, so what I build looks as good as it works.
+
+<table width="100%">
+
+<tr>
+<td width="40" align="center"><img src="https://api.iconify.design/lucide/trophy.svg?color=%23A855F7" width="24" /></td>
+<td><b>IIIT Surat Hackathon Winner</b><br/>Turning ideas into working products, fast</td>
+</tr>
+
+<tr>
+<td align="center"><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%23A855F7" width="24" /></td>
+<td><b>Open Source Contributor</b><br/>GSSoC'26 · Rank #383 &nbsp;|&nbsp; ECSoC'26 · Rank #18</td>
+</tr>
+
+<tr>
+<td align="center"><img src="https://api.iconify.design/lucide/brain.svg?color=%23A855F7" width="24" /></td>
+<td><b>Problem Solver</b><br/>Practising DSA and improving on LeetCode every day</td>
+</tr>
+
+<tr>
+<td align="center"><img src="https://api.iconify.design/lucide/users.svg?color=%23A855F7" width="24" /></td>
+<td><b>Open to Collaborate</b><br/>On impactful, real-world projects</td>
+</tr>
+
+</table>
+
+</td>
+
+<td width="40%" align="center" valign="middle">
+
+<img src="images/coder-laptop.gif" width="450" alt="Coding animation" />
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 <div align="center">
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### Programming Languages
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="60" alt="C" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" alt="C++" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="60" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" alt="Python" />
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite&perline=7&theme=dark" width="535" alt="Frontend" />
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&perline=5&theme=dark" width="378" alt="Backend" />
 
 ### Design
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" width="68" alt="Figma" />
 
 ### Tools
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify,vercel,npm&perline=7&theme=dark" width="535" alt="Tools" />
 
 </div>
 
@@ -230,9 +279,17 @@ Server-side pagination and filtered CSV export for efficient exploration of larg
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vachhani-Tapan&theme=react-dark&hide_border=true&color=39FF14&line=39FF14&point=ffffff" width="100%"/>
+<img src="images/github-card.svg" width="100%" alt="GitHub activity card – Vachhani Tapan" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vachhani-Tapan&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<!-- HERO BANNER (below the GitHub stats card) -->
+<picture>
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="images/hero-dark.svg" />
+  <source media="(min-width: 700px)" srcset="images/hero-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="images/hero-m-dark.svg" />
+  <img src="images/hero-m-light.svg" width="100%" alt="Tapan Vachhani: Full-Stack Web Developer | MERN Stack | UI/UX Designer | IIIT Surat Hackathon Winner" />
+</picture>
 
 </div>
 
@@ -242,7 +299,7 @@ Server-side pagination and filtered CSV export for efficient exploration of larg
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/TapanVachhani?theme=dark&font=Karma&ext=heatmap" />
+<img src="https://leetcard.jacoblin.cool/Tapan-Vachhani?theme=dark&font=Karma&ext=heatmap" />
 
 </div>
 
@@ -252,28 +309,93 @@ Server-side pagination and filtered CSV export for efficient exploration of larg
 
 <div align="center">
 
-Contributing to **GirlScript Summer of Code (GSSoC)** and **EC(S)oC** — merged PRs, issue triage, and community contributions along the way.
-
-<table>
-  <tr>
-    <th align="center">GSSoC</th>
-    <th align="center">ECSoC</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="gssoc-badge-gssoc_champion.png" width="180"/></td>
-    <td align="center"><img src="6.png" width="180"/></td>
-  </tr>
-</table>
+Contributing to open source through **GirlScript Summer of Code (GSSoC'26)** and **Elite Coders Summer of Code (ECSoC'26)** — real-world codebases, merged PRs, and community collaboration.
 
 </div>
 
----
+<br/>
 
-## 🛠️ Technologies
+### 🟣 GSSoC'26 — GirlScript Summer of Code
+
+<table width="100%">
+<tr>
+
+<td width="230" align="center" valign="middle">
+
+<img src="images/gssoc-badge-gssoc_champion.png" width="200" alt="GSSoC'26 badge" />
+
+<br/>
+
+**🏅 Rank #383 Globally**
+
+</td>
+
+<td valign="top">
+
+### GSSoC'26 Contributor
+
+**Ranked #383 globally in GSSoC'26.**
+
+Contributed to open-source projects by working on real-world codebases and collaborating with developers through GitHub.
+
+- 🐛 Fixed bugs and worked on improving existing functionality and code quality.
+- 🔀 Used **Git** and **GitHub** for version control, branching, pull requests, and collaborative development.
+- 🧩 Gained hands-on experience understanding existing codebases, debugging, and following collaborative development workflows.
+
+</td>
+
+</tr>
+</table>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,vite,nextjs,nodejs,express,js,tailwind,html,css,mongodb,postman,github,git,figma,netlify,npm&perline=8&theme=dark" />
+<a href="images/gssoc-certificate.png">
+<img src="images/gssoc-certificate.png" width="500" alt="GSSoC'26 Certificate of Participation" />
+</a>
+
+<sub>📜 GSSoC'26 Certificate of Participation — click to view full size</sub>
+
+</div>
+
+<br/>
+
+### 🔵 ECSoC'26 — Elite Coders Summer of Code
+
+<table width="100%">
+<tr>
+
+<td width="230" align="center" valign="middle">
+
+<img src="images/6.png" width="200" alt="ECSoC'26 badge" />
+
+<br/>
+
+**🏅 Rank #18 Globally**
+
+</td>
+
+<td valign="top">
+
+### Open Source Contributor — ECSoC'26
+
+Participating in **ECSoC'26** as an Open Source Contributor.
+
+Through this program, I have been gaining practical experience working with existing codebases, understanding project requirements, solving issues, improving functionality, and submitting contributions through **Git** and **GitHub** workflows.
+
+🚀 **Ranked #18 globally among 3,900+ contributors**, reflecting consistent participation and contributions throughout the program.
+
+</td>
+
+</tr>
+</table>
+
+<div align="center">
+
+<a href="images/ecsoc-certificate.png">
+<img src="images/ecsoc-certificate.png" width="500" alt="ECSoC'26 Certificate of Excellence" />
+</a>
+
+<sub>📜 ECSoC'26 Certificate of Excellence — click to view full size</sub>
 
 </div>
 
