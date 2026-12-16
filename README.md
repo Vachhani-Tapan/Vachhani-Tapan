@@ -292,10 +292,12 @@ Server-side pagination and filtered CSV export for efficient exploration of larg
   <img src="images/hero-m-light.svg" width="100%" alt="Tapan Vachhani: Full-Stack Web Developer | MERN Stack | UI/UX Designer | IIIT Surat Hackathon Winner" />
 </picture>
 
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dist/space-shooter-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./dist/space-shooter-light.svg">
-  <img alt="GitHub contribution heatmap" src="./dist/space-shooter-dark.svg">
+  <img alt="GitHub contribution heatmap" src="./dist/space-shooter-dark.svg" width="100%">
 </picture>
 
 </div>
@@ -306,7 +308,7 @@ Server-side pagination and filtered CSV export for efficient exploration of larg
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/Tapan-Vachhani?theme=dark&font=Karma&ext=heatmap" />
+<img src="https://leetcard.jacoblin.cool/Tapan-Vachhani?theme=dark&font=Karma&ext=heatmap" width="100%" alt="LeetCode stats" />
 
 </div>
 
@@ -357,7 +359,7 @@ Contributed to open-source projects by working on real-world codebases and colla
 <div align="center">
 
 <a href="images/gssoc-certificate.png">
-<img src="images/gssoc-certificate.png" width="500" alt="GSSoC'26 Certificate of Participation" />
+<img src="images/gssoc-certificate.png" width="100%" alt="GSSoC'26 Certificate of Participation" />
 </a>
 
 <sub>📜 GSSoC'26 Certificate of Participation — click to view full size</sub>
@@ -399,7 +401,7 @@ Through this program, I have been gaining practical experience working with exis
 <div align="center">
 
 <a href="images/ecsoc-certificate.png">
-<img src="images/ecsoc-certificate.png" width="500" alt="ECSoC'26 Certificate of Excellence" />
+<img src="images/ecsoc-certificate.png" width="100%" alt="ECSoC'26 Certificate of Excellence" />
 </a>
 
 <sub>📜 ECSoC'26 Certificate of Excellence — click to view full size</sub>

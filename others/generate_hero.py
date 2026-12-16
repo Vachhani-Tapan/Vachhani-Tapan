@@ -70,7 +70,7 @@ def build(theme, mobile):
 .cur{{animation:blink 1.1s steps(1) infinite}}
 @keyframes lid{{0%,90%,100%{{transform:scaleY(1)}}94%{{transform:scaleY(.1)}}}}
 .pup{{transform-box:fill-box;transform-origin:center;animation:lid 4s infinite}}
-@media (prefers-reduced-motion:reduce){{.t,.bob,.cur,.pup{{animation:none}}}}
+@media (prefers-reduced-motion:reduce){{.t,.cur{{animation:none}}}}
 text{{font-family:{SERIF}}}
 </style>''')
     out.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="22" fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="2"/>')
