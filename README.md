@@ -279,8 +279,9 @@ Server-side pagination and filtered CSV export for efficient exploration of larg
 
 <div align="center">
 
-<img src="images/github-card.svg" width="100%" alt="GitHub activity card – Vachhani Tapan" />
-
+<p align="center">
+  <a href="https://githubcard.com/Vachhani-Tapan/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity"><img src="https://githubcard.com/Vachhani-Tapan.svg?template=profile-instrument-activity" alt="GitHub profile card" width="100%" /></a>
+</p>
 <br/><br/>
 
 <!-- HERO BANNER (below the GitHub stats card) -->
