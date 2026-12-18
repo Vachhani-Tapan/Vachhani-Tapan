@@ -162,14 +162,15 @@ text{font-family:Georgia, 'Times New Roman', serif}
 <rect x="503" y="508" width="22" height="22" rx="4" fill="#2a2926"/>
 <rect class="t" x="528" y="508" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:2.5s;animation-delay:-0.1s"/>
 <rect x="553" y="508" width="22" height="22" rx="4" fill="#4a4590"/>
-<rect class="t" x="3" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:4.8s;animation-delay:-3.3s"/>
+<rect class="t" x="578" y="508" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:4.8s;animation-delay:-3.3s"/>
+<rect x="3" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="28" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
-<rect class="t" x="53" y="533" width="22" height="22" rx="4" fill="#8b78ec" style="animation-duration:5.2s;animation-delay:-1.8s"/>
-<rect class="t" x="78" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:4.2s;animation-delay:-2.6s"/>
+<rect class="t" x="53" y="533" width="22" height="22" rx="4" fill="#8b78ec" style="animation-duration:3.4s;animation-delay:-0.7s"/>
+<rect x="78" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="103" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
-<rect class="t" x="128" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:5.3s;animation-delay:-2.5s"/>
-<rect class="t" x="153" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:3.5s;animation-delay:-1.3s"/>
-<rect x="178" y="533" width="22" height="22" rx="4" fill="#6a58c8"/>
+<rect x="128" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
+<rect class="t" x="153" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:5.3s;animation-delay:-2.5s"/>
+<rect class="t" x="178" y="533" width="22" height="22" rx="4" fill="#6a58c8" style="animation-duration:3.5s;animation-delay:-1.3s"/>
 <rect x="203" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="228" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="253" y="533" width="22" height="22" rx="4" fill="#33312d"/>
@@ -185,7 +186,7 @@ text{font-family:Georgia, 'Times New Roman', serif}
 <rect class="t" x="503" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:3.8s;animation-delay:-4.6s"/>
 <rect x="528" y="533" width="22" height="22" rx="4" fill="#1f1e1b"/>
 <rect x="553" y="533" width="22" height="22" rx="4" fill="#1f1e1b"/>
-<text x="40" y="369" font-size="14" fill="#a8a399">2,559 contributions in the last year</text>
+<text x="40" y="369" font-size="14" fill="#a8a399">2,560 contributions in the last year</text>
 <g transform="translate(480,337)"><g class="bob">
 <polygon points="6,16 13,0 23,13" fill="#6b5f55"/><polygon points="50,16 43,0 33,13" fill="#6b5f55"/><ellipse cx="28" cy="40" rx="26" ry="28" fill="#6b5f55"/><ellipse cx="28" cy="52" rx="14" ry="15" fill="#efe6d8"/><circle cx="17" cy="30" r="11" fill="#ffffff" stroke="#a78bfa" stroke-width="3"/><circle cx="39" cy="30" r="11" fill="#ffffff" stroke="#a78bfa" stroke-width="3"/><line x1="27" y1="30" x2="29" y2="30" stroke="#a78bfa" stroke-width="3"/><circle class="pup" cx="18" cy="31" r="5" fill="#241f1c"/><circle class="pup" cx="38" cy="31" r="5" fill="#241f1c"/><polygon points="24,39 32,39 28,47" fill="#f4a63a"/>
 </g></g>
