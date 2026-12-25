@@ -162,13 +162,14 @@ text{font-family:Georgia, 'Times New Roman', serif}
 <rect x="503" y="508" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect class="t" x="528" y="508" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:4.8s;animation-delay:-3.3s"/>
 <rect x="553" y="508" width="22" height="22" rx="4" fill="#4a4590"/>
+<rect x="578" y="508" width="22" height="22" rx="4" fill="#2a2926"/>
 <rect x="3" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
-<rect class="t" x="28" y="533" width="22" height="22" rx="4" fill="#8b78ec" style="animation-duration:3.4s;animation-delay:-0.7s"/>
+<rect class="t" x="28" y="533" width="22" height="22" rx="4" fill="#8b78ec" style="animation-duration:2.7s;animation-delay:-3.1s"/>
 <rect x="53" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="78" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
-<rect x="103" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
-<rect class="t" x="128" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:5.3s;animation-delay:-2.5s"/>
-<rect class="t" x="153" y="533" width="22" height="22" rx="4" fill="#6a58c8" style="animation-duration:3.5s;animation-delay:-1.3s"/>
+<rect class="t" x="103" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:5.3s;animation-delay:-2.5s"/>
+<rect class="t" x="128" y="533" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:3.5s;animation-delay:-1.3s"/>
+<rect x="153" y="533" width="22" height="22" rx="4" fill="#6a58c8"/>
 <rect x="178" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="203" y="533" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="228" y="533" width="22" height="22" rx="4" fill="#33312d"/>

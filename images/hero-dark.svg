@@ -304,7 +304,8 @@ text{font-family:Georgia, 'Times New Roman', serif}
 <rect x="1103" y="443" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect x="1128" y="443" width="22" height="22" rx="4" fill="#4a4590"/>
 <rect class="t" x="1153" y="443" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:2.8s;animation-delay:-1.3s"/>
-<rect class="t" x="3" y="468" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:3.4s;animation-delay:-1.6s"/>
+<rect x="1178" y="443" width="22" height="22" rx="4" fill="#2a2926"/>
+<rect class="t" x="3" y="468" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:5.4s;animation-delay:-4.9s"/>
 <rect x="28" y="468" width="22" height="22" rx="4" fill="#2d2b27"/>
 <rect class="t" x="53" y="468" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:2.3s;animation-delay:-4.4s"/>
 <rect class="t" x="78" y="468" width="22" height="22" rx="4" fill="#4a4590" style="animation-duration:2.8s;animation-delay:-1.7s"/>
