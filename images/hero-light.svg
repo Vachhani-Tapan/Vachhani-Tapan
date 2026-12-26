@@ -352,6 +352,7 @@ text{font-family:Georgia, 'Times New Roman', serif}
 <rect x="1103" y="468" width="22" height="22" rx="4" fill="#ecebe6"/>
 <rect x="1128" y="468" width="22" height="22" rx="4" fill="#efeeea"/>
 <rect x="1153" y="468" width="22" height="22" rx="4" fill="#e4e2db"/>
+<rect x="1178" y="468" width="22" height="22" rx="4" fill="#e4e2db"/>
 <text x="48" y="304" font-size="15" fill="#6b665c">2,568 contributions in the last year</text>
 <g transform="translate(1000,272)"><g class="bob">
 <polygon points="6,16 13,0 23,13" fill="#8a7b6e"/><polygon points="50,16 43,0 33,13" fill="#8a7b6e"/><ellipse cx="28" cy="40" rx="26" ry="28" fill="#8a7b6e"/><ellipse cx="28" cy="52" rx="14" ry="15" fill="#f6efe3"/><circle cx="17" cy="30" r="11" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><circle cx="39" cy="30" r="11" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/><line x1="27" y1="30" x2="29" y2="30" stroke="#7c3aed" stroke-width="3"/><circle class="pup" cx="18" cy="31" r="5" fill="#241f1c"/><circle class="pup" cx="38" cy="31" r="5" fill="#241f1c"/><polygon points="24,39 32,39 28,47" fill="#f4a63a"/>
